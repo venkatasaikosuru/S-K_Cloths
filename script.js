@@ -51,8 +51,8 @@ function renderHero() {
         <div class="cta"><button class="btn big" data-open="All"><svg class="ic"><use href="#i-bag"/></svg>Shop Now →</button><a class="btn ghost big" href="#signature"><svg class="ic"><use href="#i-sparkle"/></svg>Signature Pieces</a></div>
       </div>
       <div class="stagebox">
-        <svg class="rib" viewBox="0 0 700 420" aria-hidden="true"><defs><linearGradient id="rg${k}" x1="0" x2="1"><stop offset="0" stop-color="#e8cd82" stop-opacity="0"/><stop offset=".55" stop-color="#f6dc8e"/><stop offset="1" stop-color="#e8cd82" stop-opacity=".25"/></linearGradient></defs><path d="M10 330C170 420 470 380 690 90" fill="none" stroke="url(#rg${k})" stroke-width="4"/><path d="M40 300C190 390 470 350 650 130" fill="none" stroke="url(#rg${k})" stroke-width="1.5" opacity=".6"/></svg>
-        <svg class="vase" viewBox="0 0 140 320" aria-hidden="true"><g stroke="#c9a24a" stroke-width="2" fill="none"><path d="M70 230C60 170 40 120 30 70M72 230C80 160 105 120 112 60M70 230C70 180 66 130 70 90"/></g><g fill="#f08ca8"><circle cx="30" cy="68" r="8"/><circle cx="42" cy="95" r="6"/><circle cx="110" cy="58" r="8"/><circle cx="100" cy="92" r="6"/><circle cx="70" cy="88" r="7"/><circle cx="52" cy="130" r="5"/><circle cx="92" cy="135" r="5"/></g><path d="M52 230h40l-4 80H56z" fill="#c9a24a"/><path d="M52 230h40l-1 14H53z" fill="#e8cd82"/></svg>
+        <svg class="rib" viewBox="0 0 700 420" aria-hidden="true"><defs><linearGradient id="rg${k}" x1="0" x2="1"><stop offset="0" stop-color="#f6d57e" stop-opacity="0"/><stop offset=".55" stop-color="#f6dc8e"/><stop offset="1" stop-color="#f6d57e" stop-opacity=".25"/></linearGradient></defs><path d="M10 330C170 420 470 380 690 90" fill="none" stroke="url(#rg${k})" stroke-width="4"/><path d="M40 300C190 390 470 350 650 130" fill="none" stroke="url(#rg${k})" stroke-width="1.5" opacity=".6"/></svg>
+        <svg class="vase" viewBox="0 0 140 320" aria-hidden="true"><g stroke="#d9a53a" stroke-width="2" fill="none"><path d="M70 230C60 170 40 120 30 70M72 230C80 160 105 120 112 60M70 230C70 180 66 130 70 90"/></g><g fill="#f08ca8"><circle cx="30" cy="68" r="8"/><circle cx="42" cy="95" r="6"/><circle cx="110" cy="58" r="8"/><circle cx="100" cy="92" r="6"/><circle cx="70" cy="88" r="7"/><circle cx="52" cy="130" r="5"/><circle cx="92" cy="135" r="5"/></g><path d="M52 230h40l-4 80H56z" fill="#d9a53a"/><path d="M52 230h40l-1 14H53z" fill="#f6d57e"/></svg>
         <div class="hero-img"><img src="${s.img}" alt=""></div><div class="pod"></div><i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i></div>
     </div></div>`).join("") +
     `<div class="dots">${SLIDES.map((_, k) => `<button aria-label="Slide ${k + 1}" data-slide="${k}" class="${k === 0 ? "on" : ""}"></button>`).join("")}</div>`;
@@ -85,7 +85,7 @@ track.addEventListener("scroll", () => { // the 3 dots show how far the carousel
 $("#prev").onclick = () => slideTypes(-1);
 $("#next").onclick = () => slideTypes(1);
 
-// ============ 5. SIGNATURE FLIP CARDS (your wireframe layout) ============
+// ============ 5. SIGNATURE CARDS (your wireframe layout, no flip: click a card to open its category) ============
 function renderFlipCards() {
   const order = [9, 1, 2, 3, 5, 6, 8];            // which products appear
   const size = ["c6", "c6", "", "", "", "c8", ""]; // row 1: two wide, row 2: three tall, row 3: wide + narrow
@@ -94,8 +94,7 @@ function renderFlipCards() {
     const front = wide
       ? `<div class="face front wide"><div class="txt"><span class="tagline">${p.cat}</span><h3>${p.name}</h3><span class="vd">View Details →</span></div><img src="${p.img}" alt="${p.name}"></div>`
       : `<div class="face front"><img src="${p.img}" alt="${p.name}"><div class="cap"><span>${p.name}</span><b>→</b></div></div>`;
-    const back = `<div class="face back"><h3>${p.name}</h3><hr><p>${p.fabric}</p><b class="price">${rs(p.price)}</b><button class="btn" data-add="${p.id}">Add to bag</button></div>`;
-    return `<div class="card ${size[i]}" tabindex="0"><div class="in">${front}${back}</div></div>`;
+    return `<div class="card ${size[i]}" data-open="${p.cat}" tabindex="0">${front}</div>`;
   }).join("");
 }
 
@@ -137,10 +136,7 @@ function renderCart() {
 
   const msg =
     "Hi S&K Clothing, I would like to order:\n" +
-    lines.map((l) =>
-      `• ${l.name} x${l.qty} (${rs(l.price * l.qty)})`
-    ).join("\n") +
-    `\nTotal: ${rs(total)}`;
+    lines.map((l) => `• ${l.name}`).join("\n");
 
   if ($("#drawer")) {
     $("#drawer").innerHTML = `
@@ -360,17 +356,6 @@ document.addEventListener("click", (e) => {
 
     openDrawer(false);
 
-  } else if (q(".card")) {
-
-    const c = q(".card");
-    const was = c.classList.contains("flip");
-
-    document.querySelectorAll(".card.flip")
-      .forEach((x) => x.classList.remove("flip"));
-
-    if (!was) {
-      c.classList.add("flip");
-    }
   }
 });
 
@@ -533,3 +518,4 @@ renderAll();
 renderCart();
 renderUser();
 initReveal();
+x
