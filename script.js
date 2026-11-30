@@ -1,22 +1,64 @@
 // ============ 1. ALL EDITABLE CONTENT (brand, products, categories, slides) ============
-const BRAND = { name: "S&K Clothing", tagline: "Style · Fashion · Elegance", slogan: "Shop More, Save More.", phone: "+91 6301432430", whatsapp: "916301432430" };
+const BRAND = { name: "S&K Clothing", tagline: "Style · Fashion · Elegance", slogan: "Shop More, Save More.", phone: "+917013976250", whatsapp: "917013976250" };
 
 // Products. Prices are PLACEHOLDERS: replace with your real prices.
 // cat must be one of your 6 clothing types (see CATS below)
+//{ id: 4, name: "Marigold Heritage Print Suit", cat: "Ethnic Suit", img: "images/p4.jpg", price: 2999, mrp: 4299, tag: "New", fabric: "Digital-print lawn with a paisley border dupatta" },
 const PRODUCTS = [
-  { id: 1, name: "Plum Zardosi Anarkali", cat: "Ethnic Suit", img: "images/p1.jpg", price: 3499, mrp: 4999, tag: "Bestseller", fabric: "Silk-blend kurta with zardosi yoke and floral organza dupatta" },
-  { id: 2, name: "Rosewood Floral Anarkali Set", cat: "Ethnic Gown", img: "images/p2.jpg", price: 2799, mrp: 3999, tag: "New", fabric: "Soft mul cotton with pintucks, tiny floral motifs and a tasselled dupatta" },
-  { id: 3, name: "Olive Rose Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p3.jpg", price: 1899, mrp: 2799, tag: "", fabric: "Cotton blend with lace neckline and thread-work roses" },
-  { id: 4, name: "Marigold Heritage Print Suit", cat: "Ethnic Suit", img: "images/p4.jpg", price: 2999, mrp: 4299, tag: "New", fabric: "Digital-print lawn with a paisley border dupatta" },
-  { id: 5, name: "Sage Chikankari Suit with Net Dupatta", cat: "Ethnic Suit", img: "images/p5.jpg", price: 2599, mrp: 3699, tag: "", fabric: "Linen-feel kurta with white thread yoke and embroidered net dupatta" },
-  { id: 6, name: "Wine and Cocoa Pleated Anarkali", cat: "Ethnic Gown", img: "images/p6.jpg", price: 2299, mrp: 3299, tag: "", fabric: "Flowing rayon pleats with a mirror-work gold yoke" },
-  { id: 7, name: "Mint Elephant Print Suit", cat: "Designer Kurta Set", img: "images/p7.jpg", price: 2699, mrp: 3899, tag: "Bestseller", fabric: "Cotton slub with elephant and palm motifs and a printed dupatta" },
-  { id: 8, name: "Violet Block Print Cotton Set", cat: "Designer Kurta Set", img: "images/p8.jpg", price: 1599, mrp: 2299, tag: "", fabric: "Breathable hand-block style cotton, ideal for everyday wear" },
-  { id: 9, name: "Teal Hand-Work Anarkali", cat: "Ethnic Gown", img: "images/p9.jpg", price: 3299, mrp: 4699, tag: "New", fabric: "Georgette-feel flare with embroidered yoke and scalloped dupatta" },
-  { id: 10, name: "Magenta and Cocoa Anarkali Set", cat: "Ethnic Gown", img: "images/p10.jpg", price: 2899, mrp: 3999, tag: "", fabric: "Colour-block cotton silk with gota lace border dupatta" },
-  { id: 11, name: "Crisp White Shirt and Navy Trousers", cat: "Office Wear", img: "images/p11.jpg", price: 1799, mrp: 2499, tag: "", fabric: "Wrinkle-resistant cotton blend for a sharp, comfortable workday" },
-  { id: 12, name: "Cream Linen Kurta", cat: "Linen Kurta", img: "images/p12.jpg", price: 1299, mrp: 1899, tag: "", fabric: "Breathable linen in a soft cream tone for daily wear" },
-  { id: 13, name: "Navy Office Dress", cat: "Office Dress", img: "images/p13.jpg", price: 2199, mrp: 2999, tag: "", fabric: "Structured stretch fabric that moves easily through long days" },
+  { id: 1, name: "Plum Zardosi Anarkali", cat: "Ethnic Suit", img: "images/p1.jpg",tag: "Bestseller", fabric: "Silk-blend kurta with zardosi yoke and floral organza dupatta" },
+  { id: 2, name: "Rosewood Floral Anarkali Set", cat: "Ethnic Gown", img: "images/p2.jpg",  tag: "New", fabric: "Soft mul cotton with pintucks, tiny floral motifs and a tasselled dupatta" },
+  { id: 3, name: "Olive Rose Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p3.jpg",  tag: "", fabric: "Cotton blend with lace neckline and thread-work roses" },
+  { id: 4, name: "Marigold Heritage Print Suit", cat: "Ethnic Suit", img: "images/p4.jpg", tag: "New", fabric: "Digital-print lawn with a paisley border dupatta" },
+  { id: 5, name: "Sage Chikankari Suit with Net Dupatta", cat: "Ethnic Suit", img: "images/p5.jpg", tag: "", fabric: "Linen-feel kurta with white thread yoke and embroidered net dupatta" },
+  { id: 6, name: "Wine and Cocoa Pleated Anarkali", cat: "Ethnic Gown", img: "images/p6.jpg",  tag: "", fabric: "Flowing rayon pleats with a mirror-work gold yoke" },
+  { id: 7, name: "Mint Elephant Print Suit", cat: "Designer Kurta Set", img: "images/p7.jpg", tag: "Bestseller", fabric: "Cotton slub with elephant and palm motifs and a printed dupatta" },
+  { id: 8, name: "Violet Block Print Cotton Set", cat: "Designer Kurta Set", img: "images/p8.jpg", tag: "", fabric: "Breathable hand-block style cotton, ideal for everyday wear" },
+  { id: 9, name: "Teal Hand-Work Anarkali", cat: "Ethnic Gown", img: "images/p9.jpg",tag: "New", fabric: "Georgette-feel flare with embroidered yoke and scalloped dupatta" },
+  { id: 10, name: "Magenta and Cocoa Anarkali Set", cat: "Ethnic Gown", img: "images/p10.jpg", tag: "", fabric: "Colour-block cotton silk with gota lace border dupatta" },
+  { id: 11, name: "Crisp White Shirt and Navy Trousers", cat: "Office Wear", img: "images/p11.jpg",  tag: "", fabric: "Wrinkle-resistant cotton blend for a sharp, comfortable workday" },
+  { id: 12, name: "Cream Linen Kurta", cat: "Linen Kurta", img: "images/p12.jpg",  tag: "", fabric: "Breathable linen in a soft cream tone for daily wear" },
+  { id: 13, name: "Navy Office Dress", cat: "Office Dress", img: "images/p13.jpg",  tag: "", fabric: "Structured stretch fabric that moves easily through long days" },
+  { id: 14, name: "Olive Floral Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p14.jpg", tag: "New", fabric: "Soft cotton blend with hand-embroidered floral motifs and matching trousers" },
+  { id: 15, name: "Emerald and Royal Blue Anarkali", cat: "Ethnic Gown", img: "images/p15.jpg", tag: "", fabric: "Two-tone flared anarkali with a gold-trim yoke and plain dupatta" },
+  { id: 16, name: "Chocolate Scalloped Neck Kurta", cat: "Office Wear", img: "images/p16.jpg", tag: "", fabric: "Textured fabric with gold buti motifs and a scalloped neckline" },
+  { id: 17, name: "Scarlet Buti Straight Kurta", cat: "Office Wear", img: "images/p17.jpg", tag: "", fabric: "Woven cotton with fine stripes, buti motifs and a notched neckline" },
+  { id: 18, name: "Navy Gold Buti Kurta", cat: "Office Wear", img: "images/p18.jpg", tag: "", fabric: "Navy cotton with golden buti prints, easy for daily office wear" },
+  { id: 19, name: "Steel Blue Scalloped Kurta", cat: "Office Wear", img: "images/p19.jpg", tag: "", fabric: "Silk-feel fabric with gold motifs and a scalloped neckline" },
+  { id: 20, name: "Magenta Floral Anarkali Suit", cat: "Ethnic Suit", img: "images/p20.jpg", tag: "New", fabric: "Soft cotton silk kurta with floral threadwork and a net dupatta" },
+  { id: 21, name: "Red Bandhani Print Suit", cat: "Ethnic Suit", img: "images/p21.jpg", tag: "", fabric: "Printed cotton kurta set with a contrast bandhani dupatta" },
+  { id: 22, name: "Blush Embroidered Yoke Suit", cat: "Ethnic Suit", img: "images/p22.jpg", tag: "New", fabric: "Light fabric with embroidered yoke, lace border and floral dupatta" },
+  { id: 23, name: "Ivory Floral Kurta Set with Dupatta", cat: "Designer Kurta Set", img: "images/p23.jpg", tag: "", fabric: "Cream cotton with floral print and a gold-border dupatta" },
+  { id: 24, name: "Teal Floral Block Suit", cat: "Ethnic Suit", img: "images/p24.jpg", tag: "New", fabric: "Teal cotton with bold floral motifs, trousers and dupatta" },
+  { id: 25, name: "Rust Mirror-Work Suit Fabric Set", cat: "Ethnic Suit", img: "images/p25.jpg", tag: "", fabric: "Embroidered yoke kurta with mirror work, bottom and printed dupatta" },
+  { id: 26, name: "Mustard Floral Banarasi Suit", cat: "Ethnic Suit", img: "images/p26.jpg", tag: "Bestseller", fabric: "Mustard kurta with large floral motifs and a Banarasi-style dupatta" },
+  { id: 27, name: "Aubergine Embroidered Suit", cat: "Ethnic Suit", img: "images/p27.jpg", tag: "", fabric: "Deep plum kurta with embroidered hem and a sequin-dotted dupatta" },
+  { id: 28, name: "Coffee Brown Embroidered Suit", cat: "Ethnic Suit", img: "images/p28.jpg", tag: "", fabric: "Brown kurta with pink thread embroidery and a matching dupatta" },
+  { id: 29, name: "Ivory Chikan Set with Grey Dupatta", cat: "Designer Kurta Set", img: "images/p29.jpg", tag: "", fabric: "Cream embroidered kurta set with woven grey dupatta" },
+  { id: 30, name: "Navy Hem-Embroidered Suit", cat: "Ethnic Suit", img: "images/p30.jpg", tag: "", fabric: "Navy kurta with embroidered border and a coordinated dupatta" },
+  { id: 31, name: "Maroon Border-Embroidered Suit", cat: "Ethnic Suit", img: "images/p31.jpg", tag: "", fabric: "Flared kurta with white embroidered border and dupatta" },
+  { id: 32, name: "Wine and Navy Pleated Gown", cat: "Ethnic Gown", img: "images/p32.jpg", tag: "Bestseller", fabric: "Sleeveless pleated anarkali with a zari-border hem and navy dupatta" },
+  { id: 33, name: "Rust and Purple Pleated Anarkali", cat: "Ethnic Gown", img: "images/p33.jpg", tag: "", fabric: "Full-flare pleated gown with a woven border and contrast yoke" },
+  { id: 34, name: "Dusty Blue Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p34.jpg", tag: "", fabric: "Soft flared anarkali with scattered embroidery and sheer dupatta" },
+  { id: 35, name: "Powder Blue Deer Motif Anarkali", cat: "Ethnic Gown", img: "images/p35.jpg", tag: "New", fabric: "Light cotton with embroidered yoke and a scalloped dupatta" },
+  { id: 36, name: "Magenta Jamdani Suit", cat: "Ethnic Suit", img: "images/p36.jpg", tag: "", fabric: "Magenta kurta with jamdani-style motifs and a woven dupatta" },
+  { id: 37, name: "Rose Pink Printed Dupatta Suit", cat: "Ethnic Suit", img: "images/p37.jpg", tag: "", fabric: "Pale pink kurta set with a bird and floral printed dupatta" },
+  { id: 38, name: "Peach Pintuck Anarkali", cat: "Ethnic Gown", img: "images/p38.jpg", tag: "", fabric: "Peach cotton with pintucks, light embroidery and matching dupatta" },
+  { id: 39, name: "Sky Blue Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p39.jpg", tag: "", fabric: "Soft flowing anarkali with embroidered yoke and sleeves" },
+  { id: 40, name: "Caramel Buti Kurta with White Dupatta", cat: "Designer Kurta Set", img: "images/p40.jpg", tag: "", fabric: "Brown kurta with white buti panels and a lace-edge dupatta" },
+  { id: 41, name: "Pistachio Lace Kurta Set", cat: "Designer Kurta Set", img: "images/p41.jpg", tag: "", fabric: "Soft green cotton with thread embroidery and scalloped lace" },
+  { id: 42, name: "Plum Yoke Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p42.jpg", tag: "Bestseller", fabric: "Plum anarkali with a richly embroidered yoke and border dupatta" },
+  { id: 43, name: "Lime Green Flared Anarkali", cat: "Ethnic Gown", img: "images/p43.jpg", tag: "New", fabric: "Flowing lime anarkali with embroidered yoke and dupatta" },
+  { id: 44, name: "Honey Gold Floral Anarkali", cat: "Ethnic Gown", img: "images/p44.jpg", tag: "", fabric: "Golden tissue-feel anarkali with floral motifs and a contrast dupatta" },
+  { id: 45, name: "Olive Thread-Work Kurta Set", cat: "Designer Kurta Set", img: "images/p45.jpg", tag: "", fabric: "Olive cotton with embroidered yoke and floral thread-work" },
+  { id: 46, name: "Lemon Yellow Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p46.jpg", tag: "New", fabric: "Bright cotton with floral embroidery and a matching dupatta" },
+  { id: 47, name: "Yellow Lotus Print Suit", cat: "Ethnic Suit", img: "images/p47.jpg", tag: "", fabric: "Yellow sleeveless kurta with lotus prints and a net dupatta" },
+  { id: 48, name: "Rose Pink Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p48.jpg", tag: "", fabric: "Pink anarkali with embroidered yoke, pintucks and dupatta" },
+  { id: 49, name: "Grey Ikat Print Kurta", cat: "Office Wear", img: "images/p49.jpg", tag: "", fabric: "Cotton kurta with ikat motifs and an embroidered V-neck" },
+  { id: 50, name: "Plum Geometric Print Kurta", cat: "Office Wear", img: "images/p50.jpg", tag: "", fabric: "Comfortable cotton with a bold white geometric print" },
+  { id: 51, name: "Purple Star Motif Kurta", cat: "Office Wear", img: "images/p51.jpg", tag: "", fabric: "Plain-weave cotton with subtle star embroidery" },
+  
+
+  
 ];
 // Your 6 clothing types for the carousel, menu and filters (name, photo)
 const CATS = [["Ethnic Suit", "images/p5.jpg", "suit"], ["Designer Kurta Set", "images/p3.jpg", "lotus"], ["Office Wear", "images/p11.jpg", "office"], ["Linen Kurta", "images/p12.jpg", "cotton"], ["Office Dress", "images/p13.jpg", "dress"], ["Ethnic Gown", "images/p9.jpg", "gown"]];
@@ -32,7 +74,7 @@ const rs = (n) => "₹" + n.toLocaleString("en-IN");
 const wa = (t) => `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(t)}`;
 // Search matches name, category and fabric in any word order ("cotton anarkali" works)
 const matches = (p, q) => q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => `${p.name} ${p.cat} ${p.fabric}`.toLowerCase().includes(w));
-const disc = (p) => Math.round((1 - p.price / p.mrp) * 100);
+// const disc = (p) => Math.round((1 - p.price / p.mrp) * 100);
 
 // ============ 2. STATE (what the page remembers) ============
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -106,7 +148,8 @@ const productCard = (p) => `
     <button class="heart${wish.includes(p.id) ? " on" : ""}" data-heart="${p.id}" aria-label="Wishlist">♥</button>
     <button class="quick" data-add="${p.id}">Add to bag</button></div>
     <h3>${p.name}</h3>
-    <p class="pr"><b>${rs(p.price)}</b> <s>${rs(p.mrp)}</s> <em>${disc(p)}% off</em></p></article>`;
+  </article>`;
+    
 function renderHome() { $("#homeProds").innerHTML = PRODUCTS.filter((p) => p.tag).slice(0, 4).map(productCard).join(""); }
 function renderAll() {
   $("#tabs").innerHTML = ["All", ...CATS.map((c) => c[0])].map((c) => `<button data-tab="${c}" class="${c === filter ? "on" : ""}">${c}</button>`).join("");
@@ -123,20 +166,14 @@ function closeAll() { $("#all").classList.remove("on"); document.body.style.over
 
 
 // ============ 7. BAG DRAWER ============
+ 
 
 function renderCart() {
-  const lines = cart.map((c) => ({
-    ...byId(c.id),
-    qty: c.qty
-  }));
-
-  const total = lines.reduce(
-    (s, l) => s + l.price * l.qty, 0
-  );
+  const lines = cart.map((c) => ({ ...byId(c.id), qty: c.qty }));
 
   const msg =
-    "Hi S&K Clothing, I would like to order:\n" +
-    lines.map((l) => `• ${l.name}`).join("\n");
+    "Hi S&K Clothing,I would like to order:\n" +
+    lines.map((l) => `• ${l.name} × ${l.qty}`).join("\n");
 
   if ($("#drawer")) {
     $("#drawer").innerHTML = `
@@ -151,8 +188,6 @@ function renderCart() {
             <img src="${l.img}" alt="">
             <div>
               <b>${l.name}</b>
-              <p>${rs(l.price)}</p>
-
               <div class="qty">
                 <button data-qty="${l.id}" data-d="-1">−</button>
                 <span>${l.qty}</span>
@@ -160,16 +195,12 @@ function renderCart() {
               </div>
             </div>
           </div>
-        `).join("") : `
-          <p class="none">Your bag is empty.</p>
-        `}
+        `).join("") : `<p class="none">Your bag is empty.</p>`}
       </div>
 
       ${lines.length ? `
         <div class="df">
-          <p>Total <b>${rs(total)}</b></p>
-          <a class="btn" href="${wa(msg)}"
-             target="_blank" rel="noreferrer">
+          <a class="btn" href="${wa(msg)}" target="_blank" rel="noreferrer">
             Order on WhatsApp
           </a>
         </div>
@@ -177,11 +208,8 @@ function renderCart() {
     `;
   }
 
-  // Safe even when header is removed
   if ($("#bagCount")) {
-    $("#bagCount").textContent = cart.reduce(
-      (s, c) => s + c.qty, 0
-    );
+    $("#bagCount").textContent = cart.reduce((s, c) => s + c.qty, 0);
   }
 
   save();
@@ -439,18 +467,16 @@ $("#msearch")?.addEventListener("keydown", (e) => {
 // ============ CONTACT FORM ============
 
 $("#contactForm")?.addEventListener("submit", (e) => {
-
   e.preventDefault();
 
   const f = e.target.elements;
 
   window.open(
-    wa(
-      `Hi S&K Clothing, I am ${f.name.value} (${f.phone.value}). ${f.msg.value}`
-    ),
+    wa(`Hi S&K Clothing, I am ${f.name.value} (${f.phone.value}). ${f.msg.value}`),
     "_blank"
   );
 
+  e.target.reset(); // clears name, phone and message
 });
 
 
