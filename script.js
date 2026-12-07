@@ -13,7 +13,6 @@ const PRODUCTS = [
   { id: 6, name: "Wine and Cocoa Pleated Anarkali", cat: "Ethnic Gown", img: "images/p6.jpg",  tag: "", fabric: "Flowing rayon pleats with a mirror-work gold yoke" },
   { id: 7, name: "Mint Elephant Print Suit", cat: "Designer Kurta Set", img: "images/p7.jpg", tag: "Bestseller", fabric: "Cotton slub with elephant and palm motifs and a printed dupatta" },
   { id: 8, name: "Violet Block Print Cotton Set", cat: "Designer Kurta Set", img: "images/p8.jpg", tag: "", fabric: "Breathable hand-block style cotton, ideal for everyday wear" },
-  { id: 9, name: "Teal Hand-Work Anarkali", cat: "Ethnic Gown", img: "images/p9.jpg",tag: "New", fabric: "Georgette-feel flare with embroidered yoke and scalloped dupatta" },
   { id: 10, name: "Magenta and Cocoa Anarkali Set", cat: "Ethnic Gown", img: "images/p10.jpg", tag: "", fabric: "Colour-block cotton silk with gota lace border dupatta" },
   { id: 14, name: "Olive Floral Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p14.jpg", tag: "New", fabric: "Soft cotton blend with hand-embroidered floral motifs and matching trousers" },
   { id: 15, name: "Emerald and Royal Blue Anarkali", cat: "Ethnic Gown", img: "images/p15.jpg", tag: "", fabric: "Two-tone flared anarkali with a gold-trim yoke and plain dupatta" },
