@@ -15,9 +15,6 @@ const PRODUCTS = [
   { id: 8, name: "Violet Block Print Cotton Set", cat: "Designer Kurta Set", img: "images/p8.jpg", tag: "", fabric: "Breathable hand-block style cotton, ideal for everyday wear" },
   { id: 9, name: "Teal Hand-Work Anarkali", cat: "Ethnic Gown", img: "images/p9.jpg",tag: "New", fabric: "Georgette-feel flare with embroidered yoke and scalloped dupatta" },
   { id: 10, name: "Magenta and Cocoa Anarkali Set", cat: "Ethnic Gown", img: "images/p10.jpg", tag: "", fabric: "Colour-block cotton silk with gota lace border dupatta" },
-  { id: 11, name: "Crisp White Shirt and Navy Trousers", cat: "Office Wear", img: "images/p11.jpg",  tag: "", fabric: "Wrinkle-resistant cotton blend for a sharp, comfortable workday" },
-  { id: 12, name: "Cream Linen Kurta", cat: "Linen Kurta", img: "images/p12.jpg",  tag: "", fabric: "Breathable linen in a soft cream tone for daily wear" },
-  { id: 13, name: "Navy Office Dress", cat: "Office Dress", img: "images/p13.jpg",  tag: "", fabric: "Structured stretch fabric that moves easily through long days" },
   { id: 14, name: "Olive Floral Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p14.jpg", tag: "New", fabric: "Soft cotton blend with hand-embroidered floral motifs and matching trousers" },
   { id: 15, name: "Emerald and Royal Blue Anarkali", cat: "Ethnic Gown", img: "images/p15.jpg", tag: "", fabric: "Two-tone flared anarkali with a gold-trim yoke and plain dupatta" },
   { id: 16, name: "Chocolate Scalloped Neck Kurta", cat: "Office Wear", img: "images/p16.jpg", tag: "", fabric: "Textured fabric with gold buti motifs and a scalloped neckline" },
@@ -38,17 +35,13 @@ const PRODUCTS = [
   { id: 31, name: "Maroon Border-Embroidered Suit", cat: "Ethnic Suit", img: "images/p31.jpg", tag: "", fabric: "Flared kurta with white embroidered border and dupatta" },
   { id: 32, name: "Wine and Navy Pleated Gown", cat: "Ethnic Gown", img: "images/p32.jpg", tag: "Bestseller", fabric: "Sleeveless pleated anarkali with a zari-border hem and navy dupatta" },
   { id: 33, name: "Rust and Purple Pleated Anarkali", cat: "Ethnic Gown", img: "images/p33.jpg", tag: "", fabric: "Full-flare pleated gown with a woven border and contrast yoke" },
-  { id: 34, name: "Dusty Blue Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p34.jpg", tag: "", fabric: "Soft flared anarkali with scattered embroidery and sheer dupatta" },
   { id: 35, name: "Powder Blue Deer Motif Anarkali", cat: "Ethnic Gown", img: "images/p35.jpg", tag: "New", fabric: "Light cotton with embroidered yoke and a scalloped dupatta" },
-  { id: 36, name: "Magenta Jamdani Suit", cat: "Ethnic Suit", img: "images/p36.jpg", tag: "", fabric: "Magenta kurta with jamdani-style motifs and a woven dupatta" },
   { id: 37, name: "Rose Pink Printed Dupatta Suit", cat: "Ethnic Suit", img: "images/p37.jpg", tag: "", fabric: "Pale pink kurta set with a bird and floral printed dupatta" },
   { id: 38, name: "Peach Pintuck Anarkali", cat: "Ethnic Gown", img: "images/p38.jpg", tag: "", fabric: "Peach cotton with pintucks, light embroidery and matching dupatta" },
   { id: 39, name: "Sky Blue Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p39.jpg", tag: "", fabric: "Soft flowing anarkali with embroidered yoke and sleeves" },
   { id: 40, name: "Caramel Buti Kurta with White Dupatta", cat: "Designer Kurta Set", img: "images/p40.jpg", tag: "", fabric: "Brown kurta with white buti panels and a lace-edge dupatta" },
   { id: 41, name: "Pistachio Lace Kurta Set", cat: "Designer Kurta Set", img: "images/p41.jpg", tag: "", fabric: "Soft green cotton with thread embroidery and scalloped lace" },
-  { id: 42, name: "Plum Yoke Embroidered Anarkali", cat: "Ethnic Gown", img: "images/p42.jpg", tag: "Bestseller", fabric: "Plum anarkali with a richly embroidered yoke and border dupatta" },
   { id: 43, name: "Lime Green Flared Anarkali", cat: "Ethnic Gown", img: "images/p43.jpg", tag: "New", fabric: "Flowing lime anarkali with embroidered yoke and dupatta" },
-  { id: 44, name: "Honey Gold Floral Anarkali", cat: "Ethnic Gown", img: "images/p44.jpg", tag: "", fabric: "Golden tissue-feel anarkali with floral motifs and a contrast dupatta" },
   { id: 45, name: "Olive Thread-Work Kurta Set", cat: "Designer Kurta Set", img: "images/p45.jpg", tag: "", fabric: "Olive cotton with embroidered yoke and floral thread-work" },
   { id: 46, name: "Lemon Yellow Embroidered Kurta Set", cat: "Designer Kurta Set", img: "images/p46.jpg", tag: "New", fabric: "Bright cotton with floral embroidery and a matching dupatta" },
   { id: 47, name: "Yellow Lotus Print Suit", cat: "Ethnic Suit", img: "images/p47.jpg", tag: "", fabric: "Yellow sleeveless kurta with lotus prints and a net dupatta" },
@@ -129,7 +122,7 @@ $("#next").onclick = () => slideTypes(1);
 
 // ============ 5. SIGNATURE CARDS (your wireframe layout, no flip: click a card to open its category) ============
 function renderFlipCards() {
-  const order = [9, 1, 2, 3, 5, 6, 8];            // which products appear
+  const order = [10, 1, 2, 3, 5, 6, 8];            // which products appear
   const size = ["c6", "c6", "", "", "", "c8", ""]; // row 1: two wide, row 2: three tall, row 3: wide + narrow
   $("#flipGrid").innerHTML = order.map((id, i) => {
     const p = byId(id), wide = size[i] !== "";
